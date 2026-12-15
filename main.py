@@ -3,7 +3,7 @@ def P(n):
  d=n-1;s=(d&-d).bit_length()-1;d>>=s
  return all((x:=pow(a,d,n))<2 or x==n-1 or any(pow(x,1<<i,n)==n-1 for i in range(s)) for a in range(38))
 def R(n):
- for c in range(1,99):
+ for c in range(1,999):
   x=2;y=c+4
   while(d:=m.gcd(x-y,n))<2:x=(x*x+c)%n;y=(y*y+c)%n;y=(y*y+c)%n
   if d<n:return d
